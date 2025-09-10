@@ -21,3 +21,5 @@ APIs: Potential transactional integrations such as the Stripe API for payment pr
 
 Package Manager: We anticipate using npm for managing frontend dependencies and pip for Python libraries on the backend.
 
+
+
