@@ -29,3 +29,4 @@ Package Manager: We anticipate using npm for managing frontend dependencies and 
 **Roles:**
 
 Rainer : Project Manager, Editor, Analyst
+Rajvir : Database Developer, Repo master
