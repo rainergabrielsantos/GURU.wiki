@@ -23,7 +23,7 @@ Package Manager: We anticipate using npm for managing frontend dependencies and 
 
 
 **What Do We Want To Learn:**
-
+Rajvir: I want to learn how to better work with a team to achieve a project goal as will be needed in the industry. I also want to learn a bit more about frontend development as well as backend development. Learning how to work with react will also be cool.
 
 
 **Roles:**
