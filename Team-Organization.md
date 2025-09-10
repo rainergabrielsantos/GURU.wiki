@@ -38,3 +38,7 @@ Rainer : Project Manager, Editor, Analyst
 Rajvir : Database Developer, Repo master
 
 Emmanuel : Tester, Researcher, Pessimist
+
+Tochi : Frontend
+
+Jay : Backend
