@@ -25,6 +25,7 @@ Package Manager: We anticipate using npm for managing frontend dependencies and 
 **What Do We Want To Learn:**
 
 Rainer : I'm looking most forward to being a group lead for this project honing my managerial and communication skills for a long-term technical project. I'd like to have my focus while working on the project to be towards the AI implementation as it's a skillset I want to further develop.
+
 Rajvir: I want to learn how to better work with a team to achieve a project goal as will be needed in the industry. I also want to learn a bit more about frontend development as well as backend development. Learning how to work with react will also be cool.
 
 
