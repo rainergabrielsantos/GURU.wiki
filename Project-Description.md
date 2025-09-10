@@ -9,7 +9,8 @@ Technologies:
 Front-end: Python/React
 Back-end : PostgreSQL/Django
 A.I.: KNIME with LLM Integration
-Docker → for packaging and containerizing the application.
+APIs: Potential transactional integrations such as the Stripe API for payment processing and a barcode/QR scanning API for inventory management.
+
 
 Client:
 Startup
