@@ -9,11 +9,11 @@ Discord (communication) & Jira (collaboration)
 Project Overview: Our project is an AI Sales Data Analyst that establishes a Point of Sale (P.O.S.) software that stores transactional data and tracks inventory. The AI substitutes the role of a data sales analyst creating reports, suggesting recommended approaches based on data stored, tracking product and sales statistics. The AI works hand in hand with the sales software to recognize trends and establish alternatives and routes for the vendor to increase profitability, efficiency, and overall sales.
 
 Project Build Outline:
-Platform: We are planning to implement the project as a web application using React for the frontend and Django for the backend
+Platform: React to create the web application and its functions.
 
-IDE: Our team will work in VSCode, its extensions, collaboration tools, and cross-platform support make it a strong candidate for team-based development.
+IDE: VSCode for its extensions, collaboration tools, and cross-platform support.
 
-Backend: We have looked into PostgreSQL as our primary database option since it offers the reliability and structure needed for transactional and inventory data while supporting scalability for larger datasets.
+Backend: PostgreSQL for the primary database option needed for transactional and inventory data while supporting scalability for larger datasets.
 
 Libraries: For data visualization and A.I., we are considering Chart.js to create graphical reports and scikit-learn for implementing analytical models. 
 
