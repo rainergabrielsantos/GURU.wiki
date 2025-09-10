@@ -29,4 +29,5 @@ Rajvir: I want to learn how to better work with a team to achieve a project goal
 **Roles:**
 
 Rainer : Project Manager, Editor, Analyst
+
 Rajvir : Database Developer, Repo master
