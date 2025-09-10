@@ -12,14 +12,16 @@ Project Build Outline:
 Platform: React to create the web application and its functions.
 
 IDE: VSCode for its extensions, collaboration tools, and cross-platform support.
-
 Backend: PostgreSQL for the primary database option needed for transactional and inventory data while supporting scalability for larger datasets.
-
 Libraries: For data visualization and A.I., we are considering Chart.js to create graphical reports and scikit-learn for implementing analytical models. 
-
 APIs: Potential transactional integrations such as the Stripe API for payment processing and a barcode/QR scanning API for inventory management.
-
 Package Manager: We anticipate using npm for managing frontend dependencies and pip for Python libraries on the backend.
 
 
+What Do We Want To Learn:
 
+
+
+Roles:
+
+Rainer : Project Manager, Editor, Analyst
