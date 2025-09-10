@@ -35,4 +35,4 @@ Rainer : Project Manager, Editor, Analyst
 
 Rajvir : Database Developer, Repo master
 
-Emmanuel : Tester, Researcher,  Pessimist
+Emmanuel : Tester, Researcher, Pessimist
