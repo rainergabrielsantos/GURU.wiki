@@ -28,6 +28,8 @@ Rainer : I'm looking most forward to being a group lead for this project honing 
 
 Rajvir: I want to learn how to better work with a team to achieve a project goal as will be needed in the industry. I also want to learn a bit more about frontend development as well as backend development. Learning how to work with react will also be cool.
 
+Emmanuel : I want to learn working together as a team and get valuable experience about what is expected me in job environment. I'd like my focus to have a mix of roles in helping team get the best of them through insights that I hope to bring to the team.
+
 
 **Roles:**
 
