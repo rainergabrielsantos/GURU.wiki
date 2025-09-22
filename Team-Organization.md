@@ -10,7 +10,7 @@ Discord (communication) & Jira (collaboration)
 
 **Project Overview:**
 
-Our project is an AI Sales Data Analyst that establishes a Point of Sale (P.O.S.) software that stores transactional data and tracks inventory. The AI substitutes the role of a data sales analyst creating reports, suggesting recommended approaches based on data stored, tracking product and sales statistics. The AI works hand in hand with the sales software to recognize trends and establish alternatives and routes for the vendor to increase profitability, efficiency, and overall sales.
+Our project is an AI Sales Data Analyst that works as an E-Commerce focused app that stores transactional data and tracks inventory. The AI substitutes the role of a data sales analyst creating reports, suggesting recommended approaches based on data stored, tracking product and sales statistics. The AI works hand in hand with the sales software to recognize trends and establish alternatives and routes for the vendor to increase profitability, efficiency, and overall sales.
 
 **Project Build Outline:**
 
