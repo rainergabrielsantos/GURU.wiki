@@ -1,16 +1,13 @@
 Description:
 
-Project Overview:
-Our project is an AI Sales Data Analyst that establishes a Point of Sale (P.O.S.) software that stores transactional data and tracks inventory. 
-The AI substitutes the role of a data sales analyst creating reports, suggesting recommended approaches based on data stored, tracking product and sales statistics. The AI works hand in hand with the sales software to recognize trends and establish alternatives and routes for the vendor to increase profitability, efficiency, and overall sales.
+GURU is an AI business guru designed to help online entrepreneurs and retailers scale operations, grow revenue, and jump the learning curve with data-driven decisions and your own personalized AI business guru. GURU blends intelligent analytics with automated insights to guide users toward accurate, logistical, and more profitable strategies.The app allows users to store and manage inventory, track sales data, generate personalized fiscal reports, analyze performance trends, and allows access to have a perpetually learning AI guru to serve as your personal business advisor.
 
 Technologies:
 
 Front-end: Python/React
 Back-end : PostgreSQL/Django
-A.I.: KNIME with LLM Integration
-APIs: Potential transactional integrations such as the Stripe API for payment processing and a barcode/QR scanning API for inventory management.
-
+A.I.: Open AI 
+APIs: Streamlit API 
 
 Client:
 Startup
